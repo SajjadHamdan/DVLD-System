@@ -1,0 +1,26 @@
+## Visual Studio Ignore Rules
+*.sln.dotsettings.user
+*.user
+*.userosscache
+*.sln.doccache
+
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio 2015/2017/2019/2022 cache and settings
+.vs/
+
+## Database files (Exclude MDF/LDF if you want to use SQL scripts instead)
+*.mdf
+*.ldf
+
+## Others
+*.log
+*.tmp
